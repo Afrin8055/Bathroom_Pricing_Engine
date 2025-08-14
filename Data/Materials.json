@@ -1,0 +1,38 @@
+{
+  "tile_removal": {
+    "unit": "m2",
+    "cost_per_unit": 8.0,
+    "wastage_pct": 0.0,
+    "notes": "Disposal bags & protection"
+  },
+  "plumbing_shower_redo": {
+    "unit": "job",
+    "cost_per_unit": 120.0,
+    "wastage_pct": 0.05,
+    "notes": "Pipes, fittings, sealants"
+  },
+  "toilet_replace": {
+    "unit": "unit",
+    "cost_per_unit": 180.0,
+    "wastage_pct": 0.03,
+    "notes": "Standard close-coupled toilet"
+  },
+  "vanity_install": {
+    "unit": "unit",
+    "cost_per_unit": 220.0,
+    "wastage_pct": 0.05,
+    "notes": "600mm vanity + plumbing connectors"
+  },
+  "wall_repaint": {
+    "unit": "m2",
+    "cost_per_unit": 3.0,
+    "wastage_pct": 0.1,
+    "notes": "Primer+paint mid-grade"
+  },
+  "floor_tile_install": {
+    "unit": "m2",
+    "cost_per_unit": 18.0,
+    "wastage_pct": 0.1,
+    "notes": "Ceramic tiles + adhesive + grout"
+  }
+}

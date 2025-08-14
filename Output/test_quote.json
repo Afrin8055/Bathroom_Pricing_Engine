@@ -1,0 +1,92 @@
+{
+  "system": "T",
+  "zone": "bathroom",
+  "city": "Marseille",
+  "area_m2": 4.0,
+  "tasks": [
+    {
+      "task": "tile_removal",
+      "quantity": 4.0,
+      "city": "Marseille",
+      "labor_cost": 66.15,
+      "materials_cost": 32.0,
+      "cost_ex_vat": 98.15,
+      "margin_applied": 0.25,
+      "price_ex_vat": 130.87,
+      "vat_rate": 0.2,
+      "vat_amount": 26.17,
+      "total_price": 157.04
+    },
+    {
+      "task": "plumbing_shower_redo",
+      "quantity": 1.0,
+      "city": "Marseille",
+      "labor_cost": 283.5,
+      "materials_cost": 126.0,
+      "cost_ex_vat": 409.5,
+      "margin_applied": 0.25,
+      "price_ex_vat": 546.0,
+      "vat_rate": 0.2,
+      "vat_amount": 109.2,
+      "total_price": 655.2
+    },
+    {
+      "task": "toilet_replace",
+      "quantity": 1.0,
+      "city": "Marseille",
+      "labor_cost": 141.75,
+      "materials_cost": 185.4,
+      "cost_ex_vat": 327.15,
+      "margin_applied": 0.25,
+      "price_ex_vat": 436.2,
+      "vat_rate": 0.2,
+      "vat_amount": 87.24,
+      "total_price": 523.44
+    },
+    {
+      "task": "vanity_install",
+      "quantity": 1.0,
+      "city": "Marseille",
+      "labor_cost": 118.12,
+      "materials_cost": 231.0,
+      "cost_ex_vat": 349.12,
+      "margin_applied": 0.25,
+      "price_ex_vat": 465.5,
+      "vat_rate": 0.2,
+      "vat_amount": 93.1,
+      "total_price": 558.6
+    },
+    {
+      "task": "wall_repaint",
+      "quantity": 8.8,
+      "city": "Marseille",
+      "labor_cost": 49.9,
+      "materials_cost": 29.04,
+      "cost_ex_vat": 78.94,
+      "margin_applied": 0.25,
+      "price_ex_vat": 105.25,
+      "vat_rate": 0.2,
+      "vat_amount": 21.05,
+      "total_price": 126.3
+    },
+    {
+      "task": "floor_tile_install",
+      "quantity": 4.0,
+      "city": "Marseille",
+      "labor_cost": 113.4,
+      "materials_cost": 79.2,
+      "cost_ex_vat": 192.6,
+      "margin_applied": 0.25,
+      "price_ex_vat": 256.8,
+      "vat_rate": 0.2,
+      "vat_amount": 51.36,
+      "total_price": 308.16
+    }
+  ],
+  "subtotal_ex_vat": 1940.62,
+  "total_vat": 388.12,
+  "total_price": 2328.74,
+  "margin_target": 0.25,
+  "margin_minimum": 0.15,
+  "confidence_score": 1.0
+}
